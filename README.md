@@ -62,7 +62,7 @@ mysql --version
 # 1. Clone the Project
 
 bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/careflow-healthcare.git
+git clone https://github.com/shivamingale500-ui/careflow-healthcare.git
 cd careflow-healthcare
 
 
